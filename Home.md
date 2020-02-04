@@ -1,6 +1,6 @@
-****# Game Design Journal****
+****###  Game Design Journal****
 
-### ****## Playtest 1 Entry****
+****### Playtest 1 Entry****
 
 ### _Design Question_
 Is it possible to evoke feelings of urgency and competitiveness in a single player game built around reflexes and muscle memory?
