@@ -12,3 +12,39 @@ Is it possible to evoke feelings of urgency and competitiveness in a single play
 4. Were the mechanics intuitive?
 5. Were you able to notice yourself improving after a few runs? If so, do you think you have hit the plateau (or close to it) already?
 
+### _Feedback Obtained_
+First Playtest:
+1. Wished the game was longer.
+2. Cubes don't necessarily appear as appealing to shoot as the other objects.
+3. Accuracy should perhaps play a bigger part.
+4. They think limiting the amount of balls to throw would change the feel of the game a lot.
+5. Mechanics are clear and intuitive, movement constraints less so.
+6. Performance improved alongside knowledge of the game's mechanics. Pretty smooth.
+
+Second Playtest:
+1. Tried moving a lot with default controls and found that coming into bodily contact with targets would end the game.
+2. Following the first point, found out the should balls fall on the ending platform, the game would end as well. (This is something that should be fixed).
+3. Very adventurous player, pushed the game's environment.
+4. Perhaps optimize the camera a little bit.
+5. They were able to improve noticeably.
+6. They think the game should be refined around a single target type. Other target types should be added after that.
+
+Third Playtest:
+1. Quick grasp of scoring, very enthusiastic.
+2. Realized you can hit more than one object per throw, which made them more engaged.
+3. Good coding advice.
+
+Fourth Playtest:
+1. First player to try only moving the character at first, which meant they didn't initially get a good grasp of the mechanics.
+2. I explained that the game is mostly operated with the mouse, but from there was able to progress as per my expectations.
+3. The game doesn't exactly fulfill the design goal of creating a sense of urgency. It would need to be longer and perhaps be a little faster-paced.
+4. Infinite balls are definitely better.
+
+Fifth Playtest:
+1. Competitive player!
+2. Quick grasp of the scoring system, the scoreboard and how many points each target type is worth.
+3. Descent should not be faster, good speed for now.
+4. Intuitive.
+5. Ideas for different modes with moving objects, which could be interesting to explore.
+6. Limited balls would be detrimental to design goal, would go against the sense of urgency.
+
