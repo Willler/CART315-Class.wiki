@@ -51,3 +51,12 @@ Fifth Playtest:
 Reflections:
 Through each of the playtests, it became obvious that my prototype was a little bit too short to evoke the feelings I was gunning for. Moreover, it was also too short of an experience for players to be able to completely grasp all of the aspects and mechanics of the game in just a couple runs. For example, some players focused on breaking the game, others on trying to grasp the point system and the rest simply looking around and shooting balls wildly. I feel like none of them grasped the full picture without my input. However, I think that despite it's limitations, it was able to go in the direction I wanted it to go. After a couple of runs, I could see players start to develop the sense of urgency I was looking for.
 
+## **Playtest 2 Entry**
+
+### _Design Question_
+Does a puzzle platformer work well in a 3D environment with a fixed camera and limited movement options?
+
+### _Survey for Playtesters_
+1. Did the game frustrate you at any point? If so, what exactly led to this feeling?
+2. Did you take a thoughtful approach or a trial and error one when coming across different challenges?
+3. Do you think the shoddiness of the character controls took away from the experience, or added to it?
