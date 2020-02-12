@@ -5,7 +5,7 @@
 ### _Design Question_
 Is it possible to evoke feelings of urgency and competitiveness in a single player game built around reflexes and muscle memory with only simple mechanics?
 
-### _Survey for Playtesters_
+### _Survey for Play-testers_
 1. Should the game have limited balls to throw? If so, do you think it would make the game more re-playable?
 2. Are there any aspects of the game that you feel are superfluous?
 3. Are you able to grasp how you are doing score-wise while playing? Does the UI points-indicator enhance or decrease the sense of urgency you are feeling?
@@ -54,9 +54,42 @@ Through each of the playtests, it became obvious that my prototype was a little 
 ## **Playtest 2 Entry**
 
 ### _Design Question_
-Does a puzzle platformer work well in a 3D environment with a fixed camera and limited movement options?
+Can I make a simple 3D platformer both frustrating and addictive/enjoyable to play?
 
-### _Survey for Playtesters_
-1. Did the game frustrate you at any point? If so, what exactly led to this feeling?
-2. Did you take a thoughtful approach or a trial and error one when coming across different challenges?
-3. Do you think the shoddiness of the character controls took away from the experience, or added to it?
+### _Survey for Play-testers_
+a. Did the game frustrate you at any point? If so, what exactly led to this feeling?
+b. Did you take a thoughtful approach or a trial and error one when coming across different challenges?
+c. Do you think the shoddiness of the character controls took away from the experience, or added to it?
+
+First Playtest:
+a. Bouncy tile was by far the most frustrating part of the game. Not being able to walk backwards is also very frustrating. The blue tiles are very interesting because they are not immediately intuitive.
+b. A trial and error approach. They mostly just ran forward and confronted the obstacles through instinct and first impressions.
+c. The shoddy controls added to the experience, making the game frustrating, yet also kinda fun.
+
+Second Playtest:
+- Red is clearly the color to avoid.
+- Priceless moment of shock when their expectations of the bouncy tiles were completely shattered. I will call this the 'Bouncy Betrayal'.
+a. Not being able to reach the end was frustrating. The controls were frustrating as well, but not in a bad way. A suggestion would be to switch the colors so that 'Onwards' and 'Danger' are not the obvious green and red.
+c. Adds difficulty to the game. They didn't specify if this was good or bad.
+
+Third Playtest:
+- Loves the bouncy sounds.
+- Gloriously fell for the false tile trap.
+a. A little bit. The tank controls, failing to jump after investing so much time and effort into as single one.
+b. A more thoughtful and tentative approach.
+c. Adds to the difficulty, which is frustrating but still fun.
+
+Fourth Playtest:
+- Had some remarks about the controls.
+- Annoying but addictive.
+- The bouncy tiles are unexpectedly cruel.
+a. The bounces, the randomness of the bounces.
+b. Thoughtful, for the most part.
+c. Adds, but could definitely be optimized.
+
+Fifth Playtest:
+- Hates controls (playfully).
+- Thinks the bouncy tiles are a lie and offensive to actual bouncy objects.
+a. Bouncy tiles, which are 'offensive'.
+b. A mixed approach.
+c. Adds to it, in their opinion.
