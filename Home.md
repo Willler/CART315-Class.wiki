@@ -106,3 +106,38 @@ Does the sense of achievement brought forth by climbing to the top of a level wa
 2. Do you think the sounds played a large part in making the level more annoying?
 3. What sordid but fair mechanic, if any, would you suggest I could add to this level?
 
+First Playtest:
+- Determined player. Maybe a bit too hard?
+1. Hard to say if the sense of accomplishment was worth it, as he did not get very far. However, getting to see more of the level sort of did so.
+2. Yes, they were a bit annoying. They were also funny and added to the feeling of surrealism created by the level.
+3. Didn't really have an answer.
+
+Second Playtest:
+- Trial and error. Laughing a lot at what happened in the game. Commented on my prototypes and ideas always being hard & chaotic.
+- From her reactions, the random glitches made everything funnier.
+1. Not at all worth it (laughing).
+2. Yes, but funnier than annoying & it makes it more enjoyable.
+3. Fake platforms, other types of traps.
+"This is making me laugh, so at least I get something out of it."
+
+Third Playtest:
+- Hard to adjust, but the sounds are good.
+- Very scared to move, worried about the obstacles. (Stressed and cautious)
+1. Yes (?). She imagines it would get more apparent when finishing the level.
+2. Yes. Great soundtrack. It feels like it's judging you.
+3. Make yellow columns move. Ladders that break.
+
+Fourth Playtest:
+- "Ladders are a lie..? Oh. Haha."
+- Explorer-type player.
+1. Worth it if you like the challenge, less so if you're more of a casual player.
+2. More comical than annoying.
+3. Moving yellow columns.
+
+Fifth Playtest:
+- Focused. Actually tried making progress.
+1. Controls were very annoying to deal with. Probably not worth overall. It was more tedious, but not enough to stop playing.
+2. Sounds could be more annoying. Could have more as well.
+3. Input delay (which might be too evil), invisible walls.
+
+
