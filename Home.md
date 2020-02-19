@@ -93,3 +93,16 @@ Fifth Playtest:
 a. Bouncy tiles, which are 'offensive'.
 b. A mixed approach.
 c. Adds to it, in their opinion.
+
+## **Playtest 3 Entry**
+
+### _Design Question_
+
+Does the sense of achievement brought forth by climbing to the top of a level warrant the difficulty and frustration created by the climb itself?
+
+### _Survey for Play-testers_
+
+1. Do you think the sense of achievement you obtained by climbing higher and higher was worth the effort?
+2. Do you think the sounds played a large part in making the level more annoying?
+3. What sordid but fair mechanic, if any, would you suggest I could add to this level?
+
