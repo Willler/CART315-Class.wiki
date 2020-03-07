@@ -16,5 +16,41 @@ c. Do you think that you had enough space to work with?
 d. Did you feel yourself panic a little bit when you were close to the bottom of the level?
 
 ## Playtest Notes
+### Playtest 1
+a. The timing was fair, but pellets might be too small or too fast to be able to get to said timing window.
+
+b. The more the better in terms of chances, but maybe adding too much would make the level too chaotic.
+
+c. The level is big enough, but maybe make it longer for difficulty's sake.
+
+d. At the beginning not really because they had no idea what they were doing and the sprites were counter-intuitive (?).
+ However, once they figured out the mechanics, yes.
+
+### Playtest 2
+Said the mechanics were simple and clear.
+
+a. Yes, didn't feel frustrated by it, not totally sure, might be too short of timing windows.
+
+b. Yes, but the level size would probably have to change as well to match.
+
+c. Make the level longer so that you feel like you have a ways to go.
+
+d. Yes, a little bit more, but not that much.
+
+...Maybe tweaking the timings and hitboxes.
+
+### Playtest 3
+Once mechanic was figured out, quick to try spamming, but not so much in tandem with the objective.
+
+A. Yes, but gets a bit frustrated when the balls hit each other and ricochet. If the balls were a little slower, he would be able to react to it a little better.
+
+B. No idea.
+
+C. More space because it feels like you have to predict the ball's trajectory rather than react to them, which defeats the purpose.
+
+D. "Oh yeah".
 
 ## Reflections
+It seems like a lot of people were focusing on the difficulty aspect more than what we actually wanted feedback on for this prototype. Maybe it was frustration or impatience (which is close to the feeling I wanted to evoke, but not from the right part of the game) that led people to be incessant about giving feedback on timing window and hitboxes, yet I feel like some didn't even try to look past that. Note to self: maybe don't make the game so hard next time. Other than that, I obtained some good feedback on how the mechanics could further enhance the idea of 'reacting' instead of 'predicting', such as slowing down the balls so players have time to evaluate their trajectory. 
+
+When faced with a sense of urgency, most players tended to throw all acquired skill to the wind and start to rely on spamming the 'swing' button, which didn't help at all. I consider this an indication that the sense of panic I wanted to instill in players does indeed work.
