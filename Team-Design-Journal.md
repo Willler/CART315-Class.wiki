@@ -56,4 +56,20 @@ It seems like a lot of people were focusing on the difficulty aspect more than w
 When faced with a sense of urgency, most players tended to throw all acquired skill to the wind and start to rely on spamming the 'swing' button, which didn't help at all. I consider this an indication that the sense of panic I wanted to instill in players does indeed work.
 
 ***
-# Prototype 1 - Batter Up!
+# Prototype 2 - Batter Up!
+
+## Thought Process
+For this prototype, we took similar mechanics from the previous one but changed our outlook. So, while the game was still somewhat about survival and timing-based reflecting, it feels completely different to play. We took the target practice aspect from my solo prototype and took the timing reflection from Joe's solo prototype, merging them into a baseball-esque game where you have to survive an onslaught of balls aimed at you while trying to reflect the balls on enemies prowling around. When designing the prototype, I was about to make the UI, but thought that neglecting to do so will lead to a great design question.
+
+## Design Question
+Do players stay motivated to play the game in a survival-type game where there is no visible 'score' telling them how far they've made it or 'Hit Points' telling them what they have to work with?
+
+## Playtest Questions
+
+a. Were you able to mentally gauge your progress as the game went on?
+
+b. Were you frustrated at the lack of clear indication of progress or HP?
+
+c. Did the lack of information make you play more seriously than if you knew what you had to work with?
+
+d. What is the piece of information you would have liked to see the most while playing (that was not there already)?
