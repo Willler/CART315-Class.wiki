@@ -76,3 +76,73 @@ d. What is the piece of information you would have liked to see the most while p
 
 ## Playtest Results
 ### Playtest 1
+
+1. Not at all, unclear.
+
+2. Not necessarily frustrated but it certainly does not help give any indications, but I know I don't wanna die. But don't really know what I am working with.
+
+3. Would play more seriously if there was a visual goal, feels more sandbox-y although it is very clear I don't want to get hit.
+
+4. A tie between actual progress feedback (time based or enemy HP) and own HP.
+
+- Enjoyed it. "Nice direction for these mechanics, I like how they are evolving."
+- Mechanic clarity is well achieved.
+- Extra challenging if balls bounced off the wall (maybe an idea for the future).
+
+### Playtest 2
+- Player is hitting enemies more than playing out of survival instinct.
+
+1. Not everywhere, seems to be focused on defeating enemies so they don't keep track of other things. They assumed that they wouldn't die from a single hit so they didn't really pay attention to the player character.
+
+2. Frustrated is too strong a word, but it would help a lot in their opinion.
+
+3. "Yeah, sort of."
+
+4. Seeing the player HP would be great.
+
+### Playtest 3
+
+1. "No! There is no progress and I'm not getting anywhere!"
+
+2. Yes, I like progress.
+
+3. Yes. (He was more of a lackadaisical player).
+
+4. Score (Although HP would be nice too).
+
+- Would be interesting to see a subversion of progression that goes against the norms, a la Undertale.
+
+- Nice progression from last week's prototype.
+
+### Playtest 4
+
+1. No, not enough cues.
+
+2. Yeah, got confused, but not so much frustrated.
+
+3. The opposite. They would have liked to receive more instructions which would allow them to take the game seriously.
+
+4. Between HP and score, more so Score. 
+
+- Looks fun, feels fun.
+- Not sure if they understand reset conditions (in their own words).
+- Very responsive ++.
+- Balls coming out at once sometimes makes it hard to gauge what to do.
+
+### Playtest 5
+
+1. Not really, everything was pretty ambiguous, can't really tell much because the game looks the same throughout.
+
+2. A little I guess, it's a little hard to tell what you're working towards.
+
+3. The opposite. There is no clear goal.
+
+4. The Score (not sure between whether it should be time spent alive or enemies killed).
+
+- Likes the mechanics behind the differing bullet reflection speeds.
+
+- Would be nice to be rewarded for killing enemies in a different way than score, such as additional player HP.
+
+## Reflections
+
+
