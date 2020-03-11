@@ -54,3 +54,6 @@ D. "Oh yeah".
 It seems like a lot of people were focusing on the difficulty aspect more than what we actually wanted feedback on for this prototype. Maybe it was frustration or impatience (which is close to the feeling I wanted to evoke, but not from the right part of the game) that led people to be incessant about giving feedback on timing window and hitboxes, yet I feel like some didn't even try to look past that. Note to self: maybe don't make the game so hard next time. Other than that, I obtained some good feedback on how the mechanics could further enhance the idea of 'reacting' instead of 'predicting', such as slowing down the balls so players have time to evaluate their trajectory. 
 
 When faced with a sense of urgency, most players tended to throw all acquired skill to the wind and start to rely on spamming the 'swing' button, which didn't help at all. I consider this an indication that the sense of panic I wanted to instill in players does indeed work.
+
+***
+# Prototype 1 - Batter Up!
