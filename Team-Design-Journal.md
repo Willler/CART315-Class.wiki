@@ -73,3 +73,6 @@ b. Were you frustrated at the lack of clear indication of progress or HP?
 c. Did the lack of information make you play more seriously than if you knew what you had to work with?
 
 d. What is the piece of information you would have liked to see the most while playing (that was not there already)?
+
+## Playtest Results
+### Playtest 1
