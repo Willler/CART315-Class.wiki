@@ -145,4 +145,10 @@ d. What is the piece of information you would have liked to see the most while p
 
 ## Reflections
 
+This playtest session was received a lot better than the last one overall, probably due to it being easier to get into without facing failure right away. The mechanics were more forgiving, yet very similar to our last prototype, which playtesters noticed and commented upon. Most of the comments we received in terms of the mechanics and feel of the game were very positive and some people expressed that they liked the direction we were taking things.
+
+In terms of my design question, the reactions that the playtesters displayed upon realizing that there is hardly any information to work with makes me feel justified. While some people quickly grew bored due to the lack of clear progress, Playtester #3 quickly grew dismayed and exclaimed loudly that 'there is no point!'. Through this and the reactions given by the playtesters, I realized that the feeling of 'tension' brought by a lack of info seems to be something coveted only by a small niche of players, which unfortunately did not include the playtesters from today. Seeing that reinforced the idea that even a simple UI helps players situate themselves a lot.
+
+Due to the feedback obtained during playtest, any iteration of this prototype moving forward will at least include clear cues, such as player tint turning more and more red with more damage or a timer telling the players how much time they have survived.
+
 
