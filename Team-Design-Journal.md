@@ -152,3 +152,20 @@ In terms of my design question, the reactions that the playtesters displayed upo
 Due to the feedback obtained during playtest, any iteration of this prototype moving forward will at least include clear cues, such as player tint turning more and more red with more damage or a timer telling the players how much time they have survived.
 
 
+# Prototype 3 - The Eye of the Storm
+
+## Thought Process
+In the past two prototypes, Joe and I explored the more finicky aspects of our chosen mechanics, basing our games on timing and execution to create a sense of urgency. This week, we too the ray-casting aspect of my first prototype along with the "combat" aspect of Joe's to create a simple shooter where enemies endlessly re-spawn and converge upon the player. The player then has to shoot them down to be able to survive. The scoring system in this prototype combines both player health along with enemies killed. Based on the results of team prototype #2, people had different opinions on what type of information they like to have displayed. I took that answer at face value and decided to combine things. This leads to my design question.
+
+## Design Question
+The design question I had when making this prototype was whether or not combining pieces of information such as score and player HP could provide a different experience than if they were separate. I am aware that in this case, "score" has become pretty much all "HP" and leaves little in the way of "progress", but I am nevertheless curious.
+
+## Playtest Questions
+
+a. How quickly did you realize that your health was also tied to killing enemies?
+
+b. Did the amount of health gained per kill justify the level of aggression from enemies, in your opinion?
+
+c. Did you feel like you needed a clearer indication of progress to enjoy the game, or was the current U.I good enough?
+
+d. Do you think this type of game benefits from having a single "indicator" rather than multiple sources of information like HP, Enemies Killed, Time Spent Alive, and etc?
