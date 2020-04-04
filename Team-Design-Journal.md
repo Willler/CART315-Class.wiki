@@ -172,7 +172,7 @@ d. Do you think this type of game benefits from having a single "indicator" rath
 
 ## Playtest Feedback
 
-###Charly
+### Charly
 
 a. Within the first 20s.
 
@@ -182,10 +182,10 @@ c. I wish the score and HP were discoupled so that the play session couldn’t l
 
 d. I don’t think HP should be connected to a more general score. I also think there should be some system set in place to discourage bullet spamming, perhaps making firing and missing make you lose score or hp... considering bullets destroy enemy projectiles, spamming the fire button isn’t really a fun way to play because you become effectively invincible and no longer need to think about your actions.
 
-###Tiffany
+### Tiffany
 
-a. I'll be honest, I did not realize as there were no controls stated anywhere (suggestion to put the controls inside the description or inside the actual game UI so that we know its mouseclick to kill the ennemies).
-I spend a good 3-4 mins just chasing the ennemies with the moving controls (I thought I had to catch them).
+a. I'll be honest, I did not realize as there were no controls stated anywhere (suggestion to put the controls inside the description or inside the actual game UI so that we know its mouseclick to kill the enemies).
+I spend a good 3-4 mins just chasing the enemies with the moving controls (I thought I had to catch them).
 
 b. They were pretty aggressive and I felt like the amount of health gained was not very much compared to how many balls they were throwing at me.
 
@@ -194,7 +194,7 @@ c. Definitely needed clearer indication for the controls! Maybe at the start of 
 d. I think that one indicator is fine, however, you might want to give some explanation as to why sanity -> represents your health (maybe some backstory).
 However, I do like the simple single indicator UI because it the game is pretty fast paced, and you don't want the UI to crowd too much of the screen (it would take away the focus from shooting the enemies).
 
-###Alex
+### Alex
 
 a. At first, all I could see was my health dropping very quickly but when I killed my first enemies, I noticed the health balancing itself and realized the link instantly.
 
@@ -204,7 +204,7 @@ c. By indication, I guess instructions for the controls could be nice, since tes
 
 d. This type of game benefit from this single indicator since it’s the only primordial thing to track during the game. The other indicators could be added, even if not necessary. For example, a +1 could appear where the player killed an enemy to give the player a slight sense of relief when playing.
 
-###Hazel
+### Hazel
 
 a. I noticed when I saw the color of the UI icon change back to green.
 
@@ -214,7 +214,7 @@ c. There was no obvious goal, which I think is what is missing to make it an int
 
 d. Yes, too many UI elements can be confusing and not necessarily helpful to the player.
 
-###Eugene
+### Eugene
 
 a. It was fairly obvious, though I took me a while to realized I had a weapon and could kill enemies.
 
@@ -223,9 +223,9 @@ other ability like a shield or something.
 
 c. The current U.I. was good enough
 
-d. multiple indicators would also be fun, I think this can go both ways
+d. Multiple indicators would also be fun, I think this can go both ways
 
-###Madison
+### Madison
 
 a. It was so chaotic trying to stay alive that I didn't realize that
 
@@ -235,7 +235,7 @@ c. I feel like a clearer indication of progress would have helped, maybe somethi
 
 d. I think that it is best that this game only has a single indicator because it would be too hard to try and pay attention to anything else
 
-###Sam
+### Sam
 
 a. Couldn't tell! Too focused on staying alive to even look at that corner of the screen. Would be easier for a noob like me if that info was in my face.
 
@@ -245,3 +245,9 @@ For real yes I think so, it's challenging enough to make you think about the way
 c. I want to feel like a champion so maybe a timer or a kill counter would be nice to keep track of high score. HP felt more like a survival thing than progress.
 
 d. Yes and no, less information can be easier to follow sometimes but I think the visual design aspect has more impact on how the indicators benefit the game.
+
+## Playtest Reflections
+
+What was particularly interesting to me about this prototype's playtest results was that answers tended to be a little polarizing. Players either found themselves easily adapting to the immediate aggression, using their experience within gaming to quickly grasp the controls and build-up a high HP count that allowed them to survive almost indefinitely, or they got overwhelmed by the aggression and had a hard time adapting, quickly dying. As was mentioned by a few playtesters, this could be remedied by a menu screen or simple UI elements that indicate what the controls are. Other than that, players were also divided on whether or not the present UI element fulfilled its purpose or was insufficient and too limiting. A couple people mentioned that in this type of game, simpler is better, which I personally agree with. One of the thoughts that drove me to design that UI this way was that players already had to focus most of their attention to the game itself and would barely have time to glance at the UI. However, that doesn't mean I should disregard the opinion that this simple HP-Score system does not feel rewarding to the player in any way. I think that while my approach was pretty valid, it does need to be a little more rewarding. For example, a simply "Enemies Slaughtered" indication could show progression without being too invasive.
+
+I believe that despite some feedback on the game being a little bit too hard to get into, putting a menu screen or UI instructions will help players get situated enough that the difficulty will feel more justified. Plus, with some of the changed that Joe and I are already discussing, players should have a little bit more breathing room between waves of enemies.
