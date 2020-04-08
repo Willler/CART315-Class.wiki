@@ -11,6 +11,9 @@ To further dive into the U.I and player experience portion of this iteration's d
 ## Playtest Questions
 
 a. Were you able to keep track of your score and health while playing? If not, why so?
+
 b. How well were you able to ascertain what abilities were available to you by looking at UI while playing?
+
 c. Do you feel like the UI could benefit from indicators other than numbers (such as bars and etc.)
+
 d. Do you feel like the current amount of information you have available is too much or too little? What else, if anything, would you like to see?
