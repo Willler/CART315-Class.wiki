@@ -77,3 +77,23 @@ d. I think the UI should also include the information about shooting (left mouse
 By reading the feedback to my questions, I can easily see that my design question has been more than answered. Pretty much all of the playtesters who tried the game had an easy time grasping the information that was being thrown at them, but all of them argue that while numbers are fine, different ways of representing them in the UI will definitely be more appealing. Some of the playtesters also brought forward the idea of implementing visual cues such as flashes of light or enlargement of font in order to trigger an instinctual response of "oh, it's ready" without looking directly at it. This feedback makes me think of peripheral vision and what can and what can't be seen within it. Numbers, for example, are definitely a mediocre indication if I want players to focus on the game while still being able to grasp U.I information. On the other hand, bars (such as health bars, for example) could serve as a good peripheral indicator that while a bit more vague than straight up numbers, will allow players to focus on the gameplay itself.
 
 Another concern that was brought up was the placement of the U.I. I will admit that I didn't expect the build to displace the U.I so much as opposed to what I was seeing in the unity editor, but that is still something that I should look at. In fact, I should think of this as a blessing in disguise. If I didn't make this error in placement, I wouldn't have started thinking outside of the box for how I should place information on the screen. Top left was an instinctual response to me as someone who plays a lot of action rpgs like Dark Souls, but that is not the same for everyone else. I definitely want to try another layout in the second iteration.
+
+# Iteration 2
+
+## Thought Process
+Joe and I both agreed that we were in the right direction in terms of mechanics and game feel, but a bit lacking in terms of diversity and clarity. To counter that, we decided to add bosses and mini-bosses that would act as skill checks and decided to rework the visuals and U.I outside of the player and enemy sprites. We added a menu which offers the player some lore and clear-cut instructions on how to play the game prior to being thrown in the mix. We also took the red visual scheme to heart and made both our menu and game scene a rust-red that we felt matched the gameplay well. In terms of U.I, we made some separate assets in illustrator and put the elements in less conspicuous places where it would hide less of the screen. 
+
+## Design Question
+Does the visual scheme and U.I appearance influence the way the player plays the game? If so, how does it influence their experience exactly?
+
+## Playtest Questions
+
+a. Was the game's visual scheme — from the sprites, to the background and UI elements — appealing to you? If so, what part of it stood out the most (Good or Bad).
+
+b. Do you feel like the excerpt of text (the Case File) in the menu screen influence how you perceived the enemies and your character?
+
+c. Do you feel like the UI elements are consistent throughout the game? If not, what seems to be out of place?
+
+d. Was the cooldowns turning green a good enough visual cue for you to easily grasp that an ability was ready to be used?
+
+e. Did you use abilities freely or did you prefer to save them for when you really needed them?
