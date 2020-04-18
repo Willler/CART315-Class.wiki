@@ -97,3 +97,47 @@ c. Do you feel like the UI elements are consistent throughout the game? If not, 
 d. Was the cooldowns turning green a good enough visual cue for you to easily grasp that an ability was ready to be used?
 
 e. Did you use abilities freely or did you prefer to save them for when you really needed them?
+
+## Playtest Answers
+
+### Gordon's Answers
+
+a. There very fitting for the tone and atmosphere the game is setting up for.
+
+b. No.
+
+c. They feel consistent.
+
+d. Yes.
+
+e. Save the nuke for when the boss showed up or when their was to many snipers.
+
+### Tiffany's Feedback
+
+a. I liked that the background was dark brown/reddish, but you could still distinguish the characters as well as the white trail of the gun that contrasted against it. I would've liked to see some sort of visual feedback of where my nuke dropped (but everything disappearing gave me an indication that I was using it - in addition to the countdown on the bottom right).
+
+b. The excerpt text was incomplete (though I'm not sure if it was my screen resolution or that it was on purpose.
+
+c. I did not notice any inconsistencies in the UI. However, the right click cooldown (the rightmost one) was cut out of the screen for me.
+
+d. The cooldown turning green was fine, but the number 0 was confusing. I thought it was how many nukes I had in my possessions (0) and thus, I kept looking at the screening trying to find the nuke. Only after I used the first nuke that it was clear to me that it was a cooldown.
+
+e. I tried to only use them when I needed. Part of it was me trying to see how well I could aim (relying only on my gun).
+
+### Liu Wen-Yue's Feedback
+
+a. Yes, I really like the instruction menu (especially the font!) and the background story setting. However, I find the cooldown menu (bottom right) a bit confusing. It took me a while to tell the numbers are the cooldown time for the abilities as they are having the same design as the main score tracker.
+
+b. Definitely, it gives more characteristics to the enemies. I am not sure if it’s intended or it’s my browser’s problem, the case file is incomplete (it ends with "seem enamored with").
+
+c. Yes, they are consistent throughout the game.
+
+d. As I mentioned above, it took me some time to fully understand the cooldown menu. Moreover, half of the deflect menu was cut out.
+
+e. I saved the special abilities for the bosses.
+
+## Feedback Reflections
+
+Most of the playtesters who played the game answered my design question by answering whether or not the text excerpts and visual design influenced the way they viewed and experienced the game. For two of the three people who gave feedback, the little "case file" bit of lore in the main menu helped characterize the enemies as more than simple "mindless" drones that keep swarming you. By knowing that they are "enamored" with the player, it introduces a new element into the mix that potentially makes you second guess shooting them. I especially like moral ambiguity in games, so it would be interesting to further explore such themes in future projects.
+
+In terms of the U.I itself and how consistent and clear it was, I didn't realize I had cut some corners until the playtest feedback came in. Things like elements being cut off too much or having text missing is pretty bad and things I will definitely rectify for the final submission. For the playtester who found the cooldowns unclear, I think that a small indication in the main menu will help out.
