@@ -1,1 +1,2 @@
 # Thought Process
+The final fixes for this project involved fixing the boss bug that would completely break the game along with adding some quality of life things like a game over screen that would give the player a final indication of their success (or failure). From the previous playtests, I saw that my inclusion of lore excerpts was well received so I also put some in on the game over screen. Outside of that, fixing the UI so it doesn't clip outside of the scene and fixing text errors in the menu completed our final sweep of the project.
